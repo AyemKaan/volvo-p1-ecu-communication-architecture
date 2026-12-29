@@ -1,0 +1,13 @@
+*.bin
+*.fls
+*.FLS
+*.eep
+*.hex
+*.s19
+*.mot
+*.log
+*.bak
+backups/
+__pycache__/
+.DS_Store
+Thumbs.db
